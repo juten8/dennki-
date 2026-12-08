@@ -1,0 +1,6 @@
+{
+  "name": "事業資金直接口座還元 推進事務局",
+  "description": "事業者・店舗・工場・個人宅向けの電力直接還元・店舗キャッシュレス決済導入（端末0円・手数料2%台〜）・通信割引の試算と申請を行える公式案内ポータル。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

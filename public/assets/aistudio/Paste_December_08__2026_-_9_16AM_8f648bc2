@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>事業資金直接口座還元 推進事務局 | Ｙ2Cサポート協同組合</title>
+<style>
+  /* ----------------------------------------------------
+     BASE & RESET
+  ---------------------------------------------------- */
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    background-color: #0b1329;
+    color: #f8fafc;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { text-decoration: none; color: inherit; }
+  button, input, select, textarea { font-family: inherit; font-size: inherit; }
+
+  /* ----------------------------------------------------
+     1. TOP URGENT 2-TIER BANNER
+  ---------------------------------------------------- */
+  .top-banner {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #030712;
+    border-bottom: 2px solid #d4af37;
+    padding: 9px 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+  }
+  .top-banner-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .top-banner-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .top-banner-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge-red {
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 2px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+  }
+  .badge-gold {
+    background: #d4af37;
+    color: #0b1329;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 2px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+  }
+  .banner-title {
+    font-weight: 900;
+    font-size: 13px;
+    color: #ffffff;
+  }
+  .banner-target {
+    font-size: 12px;
+    color: #94a3b8;
+  }
+  .banner-notice {
+    font-size: 11px;
+    font-weight: 800;
+    color: #f87171;
+  }
+
+  /* ----------------------------------------------------
+     2. STICKY EXECUTIVE HEADER
+  ---------------------------------------------------- */
+  .header {
+    background: rgba(11, 19, 41, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 14px 20px;
+  }
+  .header-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .logo-emblem {
+    background: linear-gradient(135deg, #d4af37 0%, #f59e0b 100%);
+    color: #0b1329;
+    font-weight: 900;
+    font-size: 18px;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+  }
+  .logo-title {
+    font-size: 17px;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 0.02em;
+  }
+  .logo-subtitle {
+    font-size: 11px;
+    color: #cbd5e1;
+    font-weight: 600;
+  }
+  .header-cta-btn {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    color: #ffffff;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 800;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .header-cta-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.4);
+  }
+
+  /* ----------------------------------------------------
+     LAYOUT CONTAINER
+  ---------------------------------------------------- */
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 28px 16px 56px;
+  }
+
+  /* ----------------------------------------------------
+     3. HERO SECTION (High impact, Deep Navy / Gold)
+  ---------------------------------------------------- */
+  .hero {
+    background: linear-gradient(135deg, #0f172a 0%, #172554 50%, #1e3a8a 100%);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 18px;
+    padding: 44px 28px;
+    text-align: center;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
+    margin-bottom: 26px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, #d4af37, #fbbf24, #d4af37);
+  }
+  .hero-pretitle {
+    display: inline-block;
+    background: rgba(212, 175, 55, 0.15);
+    border: 1px solid #d4af37;
+    color: #fde047;
+    padding: 5px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 18px;
+  }
+  .hero-title {
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 1.45;
+    margin-bottom: 18px;
+    color: #ffffff;
+    letter-spacing: -0.01em;
+  }
+  .gold-highlight {
+    color: #fbbf24;
+    text-shadow: 0 0 14px rgba(251, 191, 36, 0.4);
+    border-bottom: 2px solid rgba(251, 191, 36, 0.6);
+    padding-bottom: 2px;
+  }
+  .hero-desc {
+    font-size: 15px;
+    color: #cbd5e1;
+    max-width: 840px;
+    margin: 0 auto 24px;
+    line-height: 1.8;
+  }
+  .staff-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(11, 19, 41, 0.85);
+    border: 1px solid #d4af37;
+    color: #fde047;
+    padding: 9px 24px;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 900;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+  }
+  .staff-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #10b981;
+    box-shadow: 0 0 8px #10b981;
+  }
+
+  /* ----------------------------------------------------
+     4. PROMINENT ONLINE SEMINAR SECTION (毎週水曜日 20:00〜)
+  ---------------------------------------------------- */
+  .seminar-banner {
+    background: linear-gradient(135deg, #064e3b 0%, #065f46 60%, #047857 100%);
+    border: 2px solid #34d399;
+    border-radius: 14px;
+    padding: 22px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 8px 24px rgba(5, 150, 105, 0.25);
+  }
+  .seminar-label-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .seminar-tag {
+    display: inline-block;
+    background: #34d399;
+    color: #022c22;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 3px 10px;
+    border-radius: 4px;
+    align-self: flex-start;
+  }
+  .seminar-main-title {
+    font-size: 18px;
+    font-weight: 900;
+    color: #ffffff;
+  }
+  .seminar-time-highlight {
+    font-size: 15px;
+    font-weight: 800;
+    color: #fde047;
+    margin-top: 2px;
+  }
+  .seminar-info-note {
+    font-size: 12px;
+    color: #a7f3d0;
+  }
+  .seminar-reserve-btn {
+    background: linear-gradient(135deg, #f59e0b 0%, #d4af37 100%);
+    color: #0b1329;
+    font-weight: 900;
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    white-space: nowrap;
+  }
+  .seminar-reserve-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(245, 158, 11, 0.5);
+  }
+
+  /* ----------------------------------------------------
+     CARD COMPONENT (WHITE BASE FOR HIGH LEGIBILITY)
+  ---------------------------------------------------- */
+  .card {
+    background: #ffffff;
+    color: #0f172a;
+    border-radius: 14px;
+    padding: 32px 26px;
+    margin-bottom: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid #e2e8f0;
+  }
+  .card-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 900;
+    color: #0f172a;
+    margin-bottom: 6px;
+  }
+  .card-heading::before {
+    content: "";
+    width: 5px;
+    height: 22px;
+    background: #1e3a8a;
+    border-radius: 3px;
+  }
+  .card-subtext {
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 22px;
+  }
+
+  /* ----------------------------------------------------
+     5. CASHLESS PAYMENT SECTION (STRICTLY FROM BROCHURE)
+  ---------------------------------------------------- */
+  .cashless-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  .stat-card {
+    background: #f0f7ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 20px 16px;
+    text-align: center;
+  }
+  .stat-badge {
+    display: inline-block;
+    background: #1e3a8a;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .stat-value {
+    font-size: 24px;
+    font-weight: 900;
+    color: #1e3a8a;
+    margin-bottom: 6px;
+  }
+  .stat-value small {
+    font-size: 13px;
+  }
+  .stat-desc {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.5;
+  }
+
+  .terminal-types-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+  .terminal-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px;
+  }
+  .terminal-box-title {
+    font-size: 14px;
+    font-weight: 900;
+    color: #1e293b;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .terminal-box-desc {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.6;
+  }
+
+  /* BRANDS (Strictly: VISA, MC, JCB, AMEX, Diners, DISCOVER, iD, Edy, WAON, nanaco, 交通系IC, PayPay only) */
+  .brand-panel {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 20px;
+  }
+  .brand-panel-title {
+    font-size: 12px;
+    font-weight: 900;
+    color: #334155;
+    text-align: center;
+    margin-bottom: 12px;
+  }
+  .brand-chips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 8px;
+  }
+  .brand-chip {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 8px 10px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 900;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .brand-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+  .dot-visa { background: #1a1f71; }
+  .dot-mc { background: #eb001b; }
+  .dot-jcb { background: #007940; }
+  .dot-amex { background: #016fd0; }
+  .dot-diners { background: #004a99; }
+  .dot-discover { background: #ff6600; }
+  .dot-paypay { background: #ff0033; }
+  .dot-id { background: #1b4f9b; }
+  .dot-edy { background: #bf0000; }
+  .dot-waon { background: #00a0e9; }
+  .dot-nanaco { background: #76bc21; }
+  .dot-transit { background: #009944; }
+
+  /* 対象業種 & 不可業種 */
+  .industry-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .industry-box-ok {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 12px;
+    color: #14532d;
+    line-height: 1.6;
+  }
+  .industry-box-no {
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 12px;
+    color: #9f1239;
+    line-height: 1.6;
+  }
+  .industry-header {
+    font-weight: 900;
+    margin-bottom: 4px;
+    font-size: 13px;
+  }
+
+  /* ----------------------------------------------------
+     6. ELECTRICITY REBATE (LOW & HIGH VOLTAGE)
+  ---------------------------------------------------- */
+  .electricity-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
+  .elec-card {
+    background: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+  }
+  .elec-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .elec-title {
+    font-size: 16px;
+    font-weight: 900;
+    color: #0f172a;
+  }
+  .elec-badge {
+    background: #1e3a8a;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .elec-discount {
+    font-size: 20px;
+    font-weight: 900;
+    color: #dc2626;
+    margin-bottom: 8px;
+  }
+  .elec-discount span {
+    font-size: 13px;
+    color: #475569;
+  }
+  .elec-desc {
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.6;
+  }
+
+  /* ----------------------------------------------------
+     7. HIGH VOLTAGE / DIRECT REBATE APPLICATION FORM
+  ---------------------------------------------------- */
+  .form-section-banner {
+    background: #eff6ff;
+    border-left: 4px solid #1e3a8a;
+    padding: 9px 14px;
+    margin: 22px 0 14px;
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+    font-weight: 900;
+    color: #1e3a8a;
+  }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  @media (max-width: 720px) {
+    .form-row, .terminal-types-grid, .industry-grid, .electricity-grid {
+      grid-template-columns: 1fr;
+    }
+    .hero-title {
+      font-size: 23px;
+    }
+  }
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .form-label {
+    font-size: 13px;
+    font-weight: 900;
+    color: #1e293b;
+  }
+  .req {
+    background: #dc2626;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 4px;
+  }
+  .opt {
+    background: #94a3b8;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 4px;
+  }
+  .form-control {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  .form-control:focus {
+    outline: none;
+    border-color: #1e3a8a;
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.15);
+  }
+  .form-control[readonly] {
+    background: #f1f5f9;
+    color: #334155;
+    font-weight: 700;
+  }
+  .radio-cluster {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+  .radio-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    color: #1e293b;
+    cursor: pointer;
+  }
+
+  .privacy-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.7;
+    margin: 20px 0;
+  }
+  .privacy-modal-btn {
+    color: #2563eb;
+    font-weight: 800;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    font-size: 12px;
+  }
+  .privacy-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #e2e8f0;
+    font-weight: 900;
+    color: #0f172a;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .form-submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+    border: 2px solid #3b82f6;
+    color: #ffffff;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.4);
+    transition: transform 0.2s, background 0.2s;
+  }
+  .form-submit-btn:hover {
+    background: linear-gradient(135deg, #2563eb 0%, #1e3a8a 100%);
+    transform: translateY(-2px);
+  }
+
+  /* ----------------------------------------------------
+     8. FOOTER
+  ---------------------------------------------------- */
+  .site-footer {
+    background: #030712;
+    color: #94a3b8;
+    padding: 40px 16px;
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid #1e293b;
+  }
+  .footer-host {
+    font-size: 16px;
+    font-weight: 900;
+    color: #ffffff;
+    margin-bottom: 4px;
+  }
+  .footer-officer {
+    color: #fde047;
+    font-weight: 900;
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+  .footer-address {
+    color: #94a3b8;
+    margin-bottom: 14px;
+  }
+  .footer-link-card {
+    display: inline-block;
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    padding: 8px 20px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+  }
+  .footer-link {
+    color: #38bdf8;
+    text-decoration: underline;
+    font-weight: 800;
+  }
+
+  /* ----------------------------------------------------
+     MODALS
+  ---------------------------------------------------- */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.75);
+    z-index: 500;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-dialog {
+    background: #ffffff;
+    color: #0f172a;
+    border-radius: 12px;
+    max-width: 600px;
+    width: 100%;
+    max-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  }
+  .modal-header {
+    padding: 16px 22px;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 900;
+    font-size: 16px;
+  }
+  .modal-close-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #64748b;
+  }
+  .modal-body {
+    padding: 22px;
+    overflow-y: auto;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #334155;
+  }
+  .modal-footer {
+    padding: 14px 22px;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+  .btn-modal-close {
+    background: #e2e8f0;
+    color: #334155;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .btn-modal-action {
+    background: #10b981;
+    color: #ffffff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+  <!-- 1. 最上部：2段緊急告知バナー -->
+  <div class="top-banner">
+    <div class="top-banner-inner">
+      <div class="top-banner-row">
+        <div class="top-banner-left">
+          <span class="badge-red">電力特別還元</span>
+          <span class="banner-title">【電力（低圧・高圧）直接還元】</span>
+          <span class="banner-target">対象：事業者・店舗・工場・個人宅</span>
+        </div>
+        <div class="banner-notice">※キャンペーンは予告なく早期終了する可能性があります</div>
+      </div>
+      <div class="top-banner-row">
+        <div class="top-banner-left">
+          <span class="badge-gold">決済・通信</span>
+          <span class="banner-title">【店舗キャッシュレス導入（端末0円／手数料2%台〜）＆ 通信・スマホ割引】</span>
+          <span class="banner-target">対象：店舗（キャッシュレス導入）／ 店舗・事業所・個人（通信・スマホ特別還元）</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. エグゼクティブ・ヘッダー -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo-group">
+        <div class="logo-emblem">￥</div>
+        <div>
+          <div class="logo-title">事業資金直接口座還元 推進事務局</div>
+          <div class="logo-subtitle">担当窓口：ガイアプランニング（担当：鮎沢）</div>
+        </div>
+      </div>
+      <div>
+        <button class="header-cta-btn" onclick="openSeminarModal()">水曜20時 説明会予約</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <div class="container">
+
+    <!-- 3. ヒーローセクション -->
+    <section class="hero">
+      <div class="hero-pretitle">固定費の見直しから事業資金を手元に残すダイレクト支援</div>
+      <h1 class="hero-title">
+        単なる値引きではなく、<br>
+        <span class="gold-highlight">事業資金を手元に残す</span> オーナー直接口座還元制度
+      </h1>
+      <p class="hero-desc">
+        仲介マージンを排除し、事業者・店舗・工場・個人宅へ直接資金還元を実施。<br>
+        電気料金の削減・キャッシュバックから、店舗決済端末の完全0円化＋手数料2%台〜の最安水準導入までを一本化。
+      </p>
+      <div class="staff-badge">
+        <span class="staff-dot"></span>
+        <span>電力・決済 担当窓口：ガイアプランニング（担当：鮎沢）</span>
+      </div>
+    </section>
+
+    <!-- 4. オンライン説明会バナー（毎週水曜日 20:00〜 Google Meet開催） -->
+    <aside class="seminar-banner" id="seminarSection">
+      <div class="seminar-label-wrap">
+        <span class="seminar-tag">参加費無料・オンライン開催</span>
+        <div class="seminar-main-title">事業資金直接口座還元 制度説明会</div>
+        <div class="seminar-time-highlight">毎週水曜日 20:00〜20:45（Google Meet配信／12月限定・1月以降未定）</div>
+        <div class="seminar-info-note">※事前予約は主催元の公式ホームページ（https://shokuzai.site/home/）にて受付中</div>
+      </div>
+      <div>
+        <button class="seminar-reserve-btn" onclick="openSeminarModal()">公式HPで説明会を事前予約する</button>
+      </div>
+    </aside>
+
+    <!-- 5. キャッシュレス決済特徴（チラシ完全準拠） -->
+    <section class="card">
+      <h2 class="card-heading">店舗キャッシュレス決済導入（初期・端末・月額0円／手数料2%台〜）</h2>
+      <p class="card-subtext">最新端末の無償提供と最安水準の手数料で、店舗のキャッシュフローを手厚く防衛します</p>
+
+      <div class="cashless-stats-grid">
+        <div class="stat-card">
+          <span class="stat-badge">完全無料</span>
+          <div class="stat-value">3つの 0円</div>
+          <div class="stat-desc">初期費用・端末代金・月額費用すべて0円</div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-badge">業界最安水準</span>
+          <div class="stat-value">2%台〜 <small>(一般業種)</small></div>
+          <div class="stat-desc">※一定条件を満たした場合の料率。申込内容で変動</div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-badge">安心乗換</span>
+          <div class="stat-value">無停止対応</div>
+          <div class="stat-desc">利用中端末の解約不要。売上機会を失わず切替可能</div>
+        </div>
+      </div>
+
+      <div class="terminal-types-grid">
+        <div class="terminal-box">
+          <div class="terminal-box-title">■ 据置型端末（stera terminal）</div>
+          <div class="terminal-box-desc">最新の非接触型タッチ決済対応。オールインワンでカウンター周りスッキリ。暗証番号が見えない安心設計。</div>
+        </div>
+        <div class="terminal-box">
+          <div class="terminal-box-title">■ モバイル型端末（stera terminal）</div>
+          <div class="terminal-box-desc">クレジット・電子マネー・QRが1台で完結。客席でのテーブル会計やキッチンカー、屋外イベントに最適。</div>
+        </div>
+      </div>
+
+      <!-- ブランド一覧（チラシ掲載ブランド限定） -->
+      <div class="brand-panel">
+        <div class="brand-panel-title">【対応キャッシュレスブランド一覧（チラシ掲載ブランド限定）】</div>
+        <div class="brand-chips-grid">
+          <div class="brand-chip"><span class="brand-dot dot-visa"></span>VISA</div>
+          <div class="brand-chip"><span class="brand-dot dot-mc"></span>Mastercard</div>
+          <div class="brand-chip"><span class="brand-dot dot-jcb"></span>JCB</div>
+          <div class="brand-chip"><span class="brand-dot dot-amex"></span>AMEX</div>
+          <div class="brand-chip"><span class="brand-dot dot-diners"></span>Diners Club</div>
+          <div class="brand-chip"><span class="brand-dot dot-discover"></span>DISCOVER</div>
+          <div class="brand-chip"><span class="brand-dot dot-paypay"></span>PayPay</div>
+          <div class="brand-chip"><span class="brand-dot dot-id"></span>iD</div>
+          <div class="brand-chip"><span class="brand-dot dot-edy"></span>楽天Edy</div>
+          <div class="brand-chip"><span class="brand-dot dot-waon"></span>WAON</div>
+          <div class="brand-chip"><span class="brand-dot dot-nanaco"></span>nanaco</div>
+          <div class="brand-chip"><span class="brand-dot dot-transit"></span>交通系IC</div>
+        </div>
+      </div>
+
+      <!-- 業種区分 -->
+      <div class="industry-grid">
+        <div class="industry-box-ok">
+          <div class="industry-header">◎ 主な対象業種</div>
+          小売り / 飲食店 / 理容室 / 美容室 / ネイルサロン / まつげサロン / 動物病院 / 整骨院 / 病院・クリニック / 宿泊業（ホテル・旅館） / タクシー / 体験・レジャー施設など
+        </div>
+        <div class="industry-box-no">
+          <div class="industry-header">✕ お申込み不可業種（必ずご確認ください）</div>
+          エステサロン / エステメニュー（脱毛・フェイシャル・痩身等）を含む店舗（業態問わず） / 医療機関コードのない病院・クリニック / 前払いメニュー（回数券、コース、矯正歯科、入院前の一時金等） / 医療脱毛メニューのある病院・クリニック / 風俗店 / スナック・クラブ・キャバレー
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 電力還元（低圧・高圧） -->
+    <section class="card">
+      <h2 class="card-heading">電力（低圧・高圧）直接還元キャンペーン</h2>
+      <p class="card-subtext">電気代を根本から見直し、毎月の支払いに確実な変化をもたらします</p>
+
+      <div class="electricity-grid">
+        <div class="elec-card">
+          <div class="elec-header">
+            <span class="elec-title">低圧電力（店舗・事業所・個人）</span>
+            <span class="elec-badge">2回目〜5回目請求適用</span>
+          </div>
+          <div class="elec-discount">
+            法人 最大24,000円割引<br>
+            <span style="font-size:16px; color:#b91c1c;">（毎月最大6,000円 × 4カ月間）</span>
+          </div>
+          <div class="elec-desc">
+            個人のお客様も最大20,000円割引（毎月最大5,000円×4カ月間）。請求額から直接差し引かれ、大幅なコスト削減を実現します。
+          </div>
+        </div>
+        <div class="elec-card">
+          <div class="elec-header">
+            <span class="elec-title">高圧電力（工場・大型施設・ビル）</span>
+            <span class="elec-badge">プレローンチ事前受付中</span>
+          </div>
+          <div class="elec-discount" style="color:#1e3a8a;">
+            電気代明細による事前試算<br>
+            <span>（正式開始前に優先受領）</span>
+          </div>
+          <div class="elec-desc">
+            高圧電力は切替審査・契約に時間を要するため、電気料金明細表をご提出いただくことで、個別最適なプラン提示と試算を迅速に進めます。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 高圧電力紹介票・事業支援 総合申請フォーム -->
+    <section class="card">
+      <h2 class="card-heading">高圧電力紹介票・特別還元 登録フォーム</h2>
+      <p class="card-subtext">パンフレット紹介票の規定項目に基づき、専任担当窓口より迅速にご連絡・試算いたします</p>
+
+      <form onsubmit="handleFormSubmit(event)">
+
+        <div class="form-section-banner">① ご紹介企業情報</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">企業名 / 屋号<span class="req">必須</span></label>
+            <input type="text" class="form-control" required placeholder="例：株式会社サンプル">
+          </div>
+          <div class="form-group">
+            <label class="form-label">代表者名<span class="req">必須</span></label>
+            <input type="text" class="form-control" required placeholder="例：代表取締役 山田 太郎">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">所在地住所<span class="req">必須</span></label>
+          <input type="text" class="form-control" required placeholder="例：大阪府大阪市北区豊崎4-6-3">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">高圧利用施設名<span class="req">必須</span></label>
+            <input type="text" class="form-control" required placeholder="例：本社ビル / 第一工場 / 店舗">
+          </div>
+          <div class="form-group">
+            <label class="form-label">企業URL<span class="opt">任意</span></label>
+            <input type="url" class="form-control" placeholder="例：https://example.com">
+          </div>
+        </div>
+
+        <div class="form-section-banner">② ご紹介企業 担当者情報</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">担当者名<span class="req">必須</span></label>
+            <input type="text" class="form-control" required placeholder="例：佐藤 一郎">
+          </div>
+          <div class="form-group">
+            <label class="form-label">担当者名（フリガナ）<span class="req">必須</span></label>
+            <input type="text" class="form-control" required placeholder="例：サトウ イチロウ">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">部署名<span class="opt">任意</span></label>
+            <input type="text" class="form-control" placeholder="例：総務部 / 施設管理課">
+          </div>
+          <div class="form-group">
+            <label class="form-label">連絡先電話番号（半角ハイフンあり）<span class="req">必須</span></label>
+            <input type="tel" class="form-control" required pattern="[0-9]{2,4}-[0-9]{2,4}-[0-9]{3,4}" placeholder="例：06-0000-0000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">連絡先メールアドレス<span class="req">必須</span></label>
+          <input type="email" class="form-control" required placeholder="例：info@example.com">
+        </div>
+
+        <div class="form-section-banner">③ ご希望の連絡条件</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">ご希望の連絡方法<span class="req">必須</span></label>
+            <select class="form-control" required>
+              <option value="">選択してください</option>
+              <option value="お電話">お電話</option>
+              <option value="メール">メール</option>
+              <option value="対面">対面</option>
+              <option value="オンライン（Google Meet）">オンライン（Google Meet）</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">ご希望の連絡時間帯<span class="req">必須</span></label>
+            <select class="form-control" required>
+              <option value="">選択してください</option>
+              <option value="午前中（9:00〜12:00）">午前中（9:00〜12:00）</option>
+              <option value="12:00〜14:00">12:00〜14:00</option>
+              <option value="14:00〜16:00">14:00〜16:00</option>
+              <option value="16:00〜18:00">16:00〜18:00</option>
+              <option value="18:00以降">18:00以降</option>
+              <option value="終日いつでも可">終日いつでも可</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-section-banner">④ 明細状況・申し送り事項</div>
+        <div class="form-group">
+          <label class="form-label">電気利用量明細添付の有無<span class="req">必須</span></label>
+          <div class="radio-cluster">
+            <label class="radio-label">
+              <input type="radio" name="bill_status" value="あり" required>
+              <span>あり（手元にあり／メール等で送付可能）※試算がスムーズに進みます</span>
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="bill_status" value="なし" required>
+              <span>なし（現在準備中）</span>
+            </label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">申し送り事項（備考・補足事項）<span class="opt">任意</span></label>
+          <textarea class="form-control" rows="3" placeholder="記入例：3月までが契約期間です。他の企業からも提案が来ています。"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">担当窓口（固定）</label>
+          <input type="text" class="form-control" value="ガイアプランニング（担当：鮎沢）" readonly>
+        </div>
+
+        <!-- 個人情報規約 -->
+        <div class="privacy-box">
+          <strong>【個人情報の取り扱いに関する規約】</strong><br>
+          ご入力いただいた情報は、個人情報の保護に関する法律（個人情報保護法）に基づき適正に管理いたします。本お申込みにより取得した情報は、試算作成、説明会のご案内、および各還元制度を提供する提携各社（新電力事業者・決済代行事業者・通信事業者）ならびに担当窓口の専任担当からの直接のご連絡・コンサルティング業務にのみ利用し、目的外利用は一切行いません。<br>
+          詳細は<button type="button" class="privacy-modal-btn" onclick="openPrivacyModal()">個人情報保護方針の全文</button>をご確認ください。
+          <label class="privacy-checkbox-label">
+            <input type="checkbox" required>
+            <span>個人情報の取り扱い規約に同意して送信する（必須）</span>
+          </label>
+        </div>
+
+        <button type="submit" class="form-submit-btn">
+          入力内容を送信して担当窓口（ガイアプランニング 鮎沢）より試算連絡を受け取る
+        </button>
+      </form>
+    </section>
+
+  </div>
+
+  <!-- 8. フッター -->
+  <footer class="site-footer">
+    <div class="footer-host">担当窓口：ガイアプランニング（担当：鮎沢）</div>
+    <div class="footer-officer">運営・受付窓口：Ｙ2Cサポート協同組合</div>
+    <div class="footer-address">〒531-0072 大阪市北区豊崎4-6-3-413</div>
+    <div class="footer-link-card">
+      <a href="https://shokuzai.site/home/" target="_blank" rel="noopener noreferrer" class="footer-link">
+        公式ホームページ：https://shokuzai.site/home/
+      </a>
+    </div>
+    <div>
+      ※本キャンペーンは各提携事業者の割当・予算状況により予告なく早期終了する場合があります。<br>
+      &copy; ガイアプランニング / Ｙ2Cサポート協同組合 All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- 説明会予約モーダル -->
+  <div id="seminarModal" class="modal-overlay">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span>オンライン制度説明会のご予約</span>
+        <button type="button" class="modal-close-btn" onclick="closeSeminarModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <strong>【開催日時】</strong><br>
+        毎週水曜日 20:00〜20:45（Google Meet配信／12月限定・1月以降未定）<br><br>
+        事前の参加予約申し込みは、主催元である<strong>「Ｙ2Cサポート協同組合」公式ホームページ</strong>の受付窓口にて承っております。<br><br>
+        下のボタンより公式ホームページを開いて事前予約を完了してください。
+        <div style="margin-top:12px; padding:10px; background:#f8fafc; border-radius:6px; font-size:11px; word-break:break-all;">
+          公式受付URL: https://shokuzai.site/home/
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-modal-close" onclick="closeSeminarModal()">閉じる</button>
+        <button type="button" class="btn-modal-action" onclick="openOfficialPortal()">公式HPを開く</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 個人情報保護方針 モーダル -->
+  <div id="privacyModal" class="modal-overlay">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span>個人情報の取り扱いに関する規約</span>
+        <button type="button" class="modal-close-btn" onclick="closePrivacyModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>1. 基本方針</strong><br>
+        Ｙ2Cサポート協同組合（以下「当組合」）は、本ポータルにおいて取得する個人情報について、個人情報の保護に関する法律（個人情報保護法）及び関連法令を遵守し、適正な取り扱いと保護に努めます。</p>
+        <br>
+        <p><strong>2. 利用目的</strong><br>
+        取得した個人情報（企業名、代表者・担当者名、連絡先電話番号、メールアドレス、高圧利用施設情報、電気利用状況等）は、以下の目的でのみ利用いたします。<br>
+        ・電力（低圧・高圧）、店舗キャッシュレス決済、通信回線・スマホの直接還元および経費削減額の個別試算<br>
+        ・オンライン説明会のご案内及び参加URLの送付<br>
+        ・提携する各サービス提供会社の専任担当者からのご連絡・コンサルティング業務の遂行</p>
+        <br>
+        <p><strong>3. 第三者提供・業務連携</strong><br>
+        お客様から同意をいただいた上で、ご相談いただいた各サービスの具体的な見積もり作成および手続きのため、それぞれの提携先企業および専任営業担当に対して必要最低限の情報を連携・共有いたします。法令に基づく場合を除き、これ以外の目的で第三者へ提供することは一切ありません。</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-modal-close" onclick="closePrivacyModal()">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const officialPortalUrl = 'https://shokuzai.site/home/';
+
+    function openSeminarModal() {
+      document.getElementById('seminarModal').style.display = 'flex';
+    }
+    function closeSeminarModal() {
+      document.getElementById('seminarModal').style.display = 'none';
+    }
+    function openOfficialPortal() {
+      window.open(officialPortalUrl, '_blank', 'noopener,noreferrer');
+      closeSeminarModal();
+    }
+
+    function openPrivacyModal() {
+      document.getElementById('privacyModal').style.display = 'flex';
+    }
+    function closePrivacyModal() {
+      document.getElementById('privacyModal').style.display = 'none';
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      alert('ご送信ありがとうございます。\n\nご入力いただきました内容に基づき、担当窓口：ガイアプランニング（担当：鮎沢）および提携担当会社より、ご希望の連絡方法・時間帯に合わせて順次ご連絡・試算のご案内をさせていただきます。');
+      event.target.reset();
+    }
+  </script>
+</body>
+</html>
